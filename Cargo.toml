@@ -1,0 +1,7 @@
+[package]
+name = "bsm_pricer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+statrs = "0.19.1"
